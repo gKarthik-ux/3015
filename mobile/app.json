@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Jarvis Assistant",
+    "slug": "jarvis-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jarvis.assistant",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app needs access to microphone for voice commands",
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition for voice commands"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a0a"
+      },
+      "package": "com.jarvis.assistant",
+      "permissions": [
+        "RECORD_AUDIO",
+        "INTERNET",
+        "VIBRATE",
+        "WAKE_LOCK",
+        "READ_PHONE_STATE",
+        "SEND_SMS",
+        "READ_CONTACTS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#00a2ff"
+        }
+      ]
+    ]
+  }
+}
